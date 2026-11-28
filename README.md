@@ -13,3 +13,13 @@ K1机器人的调试代码存放在[https://github.com/user-rui221/BoosterK1-cod
 ### 修改
 [demo问题修复](./docs/change/仿真修改说明.md)
 
+### 机器人策略说明
+[行为树基础](./docs/brain/行为树基础认识.md)
+[demo主树理解](./docs/brain/demo行为主树拆解.md)
+[demo前锋子树理解](./docs/brain/前锋行为树.md)
+[brain节点代码执行流](./docs/brain/brain节点的代码执行流.md)
+[策略修改示例](./docs/brain/策略修改示例.md)
+
+
+
+
